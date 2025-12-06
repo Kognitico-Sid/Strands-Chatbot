@@ -1,1 +1,0 @@
-arn:aws:bedrock-agentcore:us-east-1:911260824006:runtime/strands_claude_streaming-lTaOCn44lt
